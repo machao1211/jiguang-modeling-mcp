@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0" AppVersion="1.0.0" Name="Jiguang CAD" Description="Jiguang local AutoCAD connector" ProductCode="{7376B8C3-B20C-4C02-A25C-F2C464966F07}" UpgradeCode="{D468E945-48B3-440A-B801-128E18B05D11}" AutodeskProduct="AutoCAD">
+  <CompanyDetails Name="Jiguang AI" />
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R23.1" SeriesMax="R23.1" />
+    <ComponentEntry AppName="Jiguang CAD" Version="1.0.0" ModuleName="./Contents/r23.1/JiguangCadBridge.dll" AppType=".Net" LoadOnAutoCADStartup="True" />
+  </Components>
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R24.0" SeriesMax="R24.3" />
+    <ComponentEntry AppName="Jiguang CAD" Version="1.0.0" ModuleName="./Contents/r24/JiguangCadBridge.dll" AppType=".Net" LoadOnAutoCADStartup="True" />
+  </Components>
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R25.0" SeriesMax="R25.0" />
+    <ComponentEntry AppName="Jiguang CAD" Version="1.0.0" ModuleName="./Contents/r25.0/JiguangCadBridge.dll" AppType=".Net" LoadOnAutoCADStartup="True" />
+  </Components>
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R25.1" SeriesMax="R25.1" />
+    <ComponentEntry AppName="Jiguang CAD" Version="1.0.0" ModuleName="./Contents/r25.1/JiguangCadBridge.dll" AppType=".Net" LoadOnAutoCADStartup="True" />
+  </Components>
+</ApplicationPackage>

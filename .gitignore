@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.runtime/
+*.db
+*.db-*
+*.log
+*.bak
+*.exe
+*.dll
+*.pyd
+*.whl
+*.zip
+*.rbz
+bin/
+obj/

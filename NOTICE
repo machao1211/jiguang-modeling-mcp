@@ -1,0 +1,24 @@
+Jiguang Modeling MCP
+Copyright 2026 Jiguang Modeling contributors
+
+This independent distribution contains Jiguang-authored modeling protocols,
+MCP adapters, safety guards, host bridge source, skills and tests, released by
+the rights holder under Apache License 2.0. It excludes the surrounding AGPL
+gateway application and does not relicense that application or any external
+runtime, SDK, proprietary software, plugin or binary. No third-party runtime
+source or executable is vendored.
+
+Separately installed dependencies retain their own licenses:
+- MCP Python SDK: MIT; ezdxf: MIT; pydantic: MIT.
+- Pillow: HPND and separately identified third-party component licenses.
+- pywin32: Python Software Foundation license and included component notices.
+- Transitive dependencies: consult their installed version metadata/notices.
+- Blender, bpy and mathutils are separately supplied by Blender (GPL).
+  This source license does not waive combined/derivative distribution duties.
+- Autodesk SDKs, .NET references, SketchUp, ODA and commercial plugins remain
+  subject to their suppliers terms; no reference assemblies are bundled.
+- Optional 3dsmax-mcp/maxmcp and SketchUp bridge runtimes are NOT included or
+  relicensed; verify exact release compatibility and licensing independently.
+
+Product names identify interoperability and do not imply endorsement.
+This license grants no third-party rights or trademarks.

@@ -1,0 +1,53 @@
+{
+  "mcpServers": {
+    "cad-reader": {
+      "command": "<PYTHON_EXECUTABLE>",
+      "args": [
+        "-B",
+        "<REPO_DIR>/src/cad_tools.py"
+      ],
+      "env": {}
+    },
+    "asset-library": {
+      "command": "<PYTHON_EXECUTABLE>",
+      "args": [
+        "-B",
+        "<REPO_DIR>/src/asset_library.py"
+      ],
+      "env": {
+        "JG_ASSET_DATA": "<ASSET_CONFIG_DIR>"
+      }
+    },
+    "blender": {
+      "command": "<PYTHON_EXECUTABLE>",
+      "args": [
+        "-B",
+        "<REPO_DIR>/src/blender_mcp_server.py"
+      ],
+      "env": {
+        "JG_SCENE_TARGET": "<SCENE_FILE>"
+      }
+    },
+    "autocad": {
+      "command": "<PYTHON_EXECUTABLE>",
+      "args": [
+        "-B",
+        "<REPO_DIR>/src/autocad_mcp_server.py"
+      ],
+      "env": {
+        "JG_SCENE_TARGET": "<SCENE_FILE>"
+      }
+    },
+    "computer": {
+      "command": "<PYTHON_EXECUTABLE>",
+      "args": [
+        "-B",
+        "<REPO_DIR>/src/computer_use_mcp.py"
+      ],
+      "env": {
+        "JG_COMPUTER_CACHE": "<CACHE_DIR>",
+        "JG_COMPUTER_CONTROL_FILE": "<CONTROL_FILE>"
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "python": "3.13.14",
+  "platform": "win32",
+  "dependencies": {
+    "mcp": "1.27.2",
+    "Pillow": "12.2.0",
+    "pywin32": "312",
+    "ezdxf": "1.4.5",
+    "pydantic": "2.13.4"
+  },
+  "results": [
+    {
+      "file": "test_asset_library.py",
+      "tests": 8,
+      "skipped": 0,
+      "ok": true,
+      "seconds": 1.251
+    },
+    {
+      "file": "test_autocad.py",
+      "tests": 5,
+      "skipped": 0,
+      "ok": true,
+      "seconds": 0.871
+    },
+    {
+      "file": "test_blender.py",
+      "tests": 11,
+      "skipped": 0,
+      "ok": true,
+      "seconds": 2.223
+    },
+    {
+      "file": "test_cad_tools.py",
+      "tests": 9,
+      "skipped": 0,
+      "ok": true,
+      "seconds": 1.878
+    },
+    {
+      "file": "test_computer_use.py",
+      "tests": 23,
+      "skipped": 0,
+      "ok": true,
+      "seconds": 1.115
+    },
+    {
+      "file": "test_desktop_profile.py",
+      "tests": 2,
+      "skipped": 0,
+      "ok": true,
+      "seconds": 0.102
+    },
+    {
+      "file": "test_scene_launch.py",
+      "tests": 10,
+      "skipped": 0,
+      "ok": true,
+      "seconds": 0.148
+    },
+    {
+      "file": "test_scenes.py",
+      "tests": 4,
+      "skipped": 0,
+      "ok": true,
+      "seconds": 0.101
+    }
+  ],
+  "seconds": 8.048,
+  "tests": 72,
+  "skipped": 0,
+  "passed": 72,
+  "failed_files": 0
+}

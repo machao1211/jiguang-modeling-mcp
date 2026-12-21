@@ -1,0 +1,5 @@
+mcp==1.27.2
+Pillow==12.2.0
+pywin32==312; sys_platform == "win32"
+ezdxf==1.4.5
+pydantic==2.13.4

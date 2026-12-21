@@ -1,0 +1,8 @@
+{
+  "files": 73,
+  "python_files": 44,
+  "findings": [],
+  "binary_files": 0,
+  "scope": "UTF-8 text, extension/magic, known private identifiers/paths, credential patterns, Python AST",
+  "limitation": "Known-pattern content checks do not establish copyright or absence of every possible secret."
+}
