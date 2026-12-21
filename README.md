@@ -1,8 +1,18 @@
 # 极光建模协议与 MCP
 
+> **官网 Website**：[https://jiguangch.top](https://jiguangch.top) · **官方桌面客户端 Desktop Client**：[极光超级设计智能体（Windows x64 下载）](https://jiguangch.top/super-agent) · **开源协议 License**：[Apache-2.0](LICENSE)
+
 独立的 Apache-2.0 自研建模协议、MCP 适配器、软件端桥接源码及七份 Skill。Python 3.13，当前宿主集成面向 Windows x64。本目录不包含周边 AGPL 网关代码，不包含第三方运行库、宿主软件或二进制插件；外部组件保留各自许可，见 [NOTICE](NOTICE) 和 [LICENSE](LICENSE)。
 
-English: Jiguang Modeling MCP provides modeling protocols, guarded MCP adapters, bridge source and skills. Windows x64 / Python 3.13 host integration. CAD reading, asset search and Blender use the included server source plus separately installed dependencies; AutoCAD needs a locally built bridge, computer control needs an authenticated host service, and Max/SketchUp modules need external compatible runtimes. No host binaries or external bridge runtime sources are bundled.
+English: Jiguang Modeling MCP provides open-source modeling protocols, guarded MCP adapters, bridge source, and design skills (Windows x64 / Python 3.13). Visit the [Jiguang Website](https://jiguangch.top) or download the [Official Desktop Client (JG Super Agent for Windows x64)](https://jiguangch.top/super-agent) for an out-of-the-box desktop experience. CAD reading, asset search and Blender use the included server source plus separately installed dependencies; AutoCAD needs a locally built bridge, computer control needs an authenticated host service, and Max/SketchUp modules need external compatible runtimes. No host binaries or external bridge runtime sources are bundled.
+
+## 官方产品与相关链接
+
+| 入口 | 链接 | 说明 |
+| --- | --- | --- |
+| 极光官网 | [https://jiguangch.top](https://jiguangch.top) | 产品主页、无限画布与建筑/室内设计工作台 |
+| 官方桌面客户端 | [https://jiguangch.top/super-agent](https://jiguangch.top/super-agent) | **极光超级设计智能体**（Windows x64 安装包），内置建模与设计软件连接能力，免手动配置环境；支持登录极光账号或接入自定义 API |
+| 本开源仓库 | [https://github.com/machao1211/jiguang-modeling-mcp](https://github.com/machao1211/jiguang-modeling-mcp) | 独立 Apache-2.0 建模协议、MCP 服务、桥接源码与 Skill，可供 Claude Code / OpenCode / Codex 或自建客户端集成 |
 
 ## 能力和前置依赖
 
@@ -37,7 +47,7 @@ python -m venv .venv
 - Claude Code：将模板的 `mcpServers` 条目放入项目 `.mcp.json`，按当前客户端提示批准。
 - OpenCode：使用其 `mcp` 配置，把每项转换为 `{"type":"local","command":["<PYTHON_EXECUTABLE>","-B","<REPO_DIR>/src/cad_tools.py"],"enabled":true}`；环境变量放 `environment`。不要原样复制 `mcpServers` 容器。
 - Codex：按当前版本的配置位置使用 TOML，例如下方 `mcp_servers`。
-- 极光客户端：由集成方注册本目录脚本和环境变量；原客户端的完整离线发行包不是本项目的一部分。没有顶栏或控制服务的客户端，应由用户自行选择目标并提供目标文件，不能假装存在同名界面。
+- 极光客户端：官方发行版可在 [https://jiguangch.top/super-agent](https://jiguangch.top/super-agent) 获取；本仓库为独立 Apache-2.0 协议与源码包，不包含完整离线客户端发行包。没有顶栏或控制服务的其他客户端，应由用户自行选择目标并提供目标文件，不能假装存在同名界面。
 
 ```toml
 [mcp_servers.cad_reader]
@@ -99,5 +109,3 @@ python -B tests/run.py
 未纳入核心测试的覆盖：原 Max 的 12 个 `test_max_*.py`、Max/SU 安装测试、完整混合场景测试和 SU 工具测试需要未包含的外部库；AutoCAD 两个原编译产物/安装测试已从本包测试副本移除，并未运行；Ruby 两个独立测试与依赖基础 operations 的批次测试保留在桥接目录，本次未运行。没有用假 DLL、宽松 mock 守卫或跳过标记制造“全部宿主通过”。
 
 发布前运行 `python -B tests/release_check.py` 检查全目录语法、禁止文件、私人路径与凭据模式。这个本地扫描只能检查已知模式，不能证明不存在任意未知秘密或确认第三方版权；发布者仍需检查差异与来源。测试日志不包含用户工程内容，发布证据只记录相对测试名与版本。
-
-本目录尚未初始化独立 Git 仓库，也没有提交、推送或远端变更。等待用户核对目录与验收结果、单独授权后，才可在本目录执行独立的初始化、提交和 GitHub 推送步骤。
